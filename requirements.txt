@@ -1,0 +1,7 @@
+opencv-python
+scikit-learn
+easyocr
+mysql-connector-python
+numpy
+pandas
+Pypdf
