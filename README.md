@@ -29,7 +29,7 @@ This project is a comprehensive pipeline for extracting text from PDF files usin
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/rajveersingh11/OCR-System.git
     cd ocr-nlp-pipeline
     ```
 
